@@ -4,7 +4,7 @@ import java.util.List;
 // Тот самый "проверочный класс", который просит задание
 public class PrimesGeneratorTest {
     public static void run() {
-        System.out.println("--- ЗАДАНИЕ 2: Генератор простых чисел ---");
+        System.out.println("задание 2");
 
         int n = 10;
         PrimesGenerator gen = new PrimesGenerator(n);
