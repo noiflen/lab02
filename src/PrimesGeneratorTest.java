@@ -1,7 +1,5 @@
 import java.util.ArrayList;
 import java.util.List;
-
-// Тот самый "проверочный класс", который просит задание
 public class PrimesGeneratorTest {
     public static void run() {
         System.out.println("задание 2");
